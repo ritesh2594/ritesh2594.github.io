@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f6f7f4">
+    <meta name="theme-color" content="#111a16">
     <meta name="description" content="Ritesh Ranjan is a PHP and Laravel developer with 5+ years of experience building scalable web applications, APIs, and enterprise platforms.">
     <title>Ritesh Ranjan — PHP &amp; Laravel Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,16 +57,32 @@
       .btn { border-radius: 7px; font-size: .9rem; font-weight: 700; padding: 11px 18px; }
       .btn-success { --bs-btn-bg: var(--green); --bs-btn-border-color: var(--green); --bs-btn-hover-bg: var(--green-dark); --bs-btn-hover-border-color: var(--green-dark); }
       .btn-outline-dark { --bs-btn-color: var(--ink); --bs-btn-border-color: #bfc9c2; --bs-btn-hover-bg: var(--ink); --bs-btn-hover-border-color: var(--ink); }
-      .hero { overflow: hidden; padding: 116px 0 86px; position: relative; }
+      .hero {
+        background: #111a16;
+        color: #f5f7f4;
+        min-height: 660px;
+        overflow: hidden;
+        padding: 145px 0 100px;
+        position: relative;
+      }
       .hero::after {
-        background: radial-gradient(ellipse at center, rgb(35 123 87 / 10%), transparent 68%);
+        background: radial-gradient(ellipse at center, rgb(79 171 116 / 17%), transparent 68%);
         content: "";
-        height: 540px;
+        height: 650px;
         pointer-events: none;
         position: absolute;
-        right: -210px;
-        top: 12px;
-        width: 620px;
+        right: -100px;
+        top: 0;
+        width: 700px;
+      }
+      .hero::before {
+        background-image: linear-gradient(rgb(255 255 255 / 3%) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 3%) 1px, transparent 1px);
+        background-size: 58px 58px;
+        content: "";
+        inset: 0;
+        mask-image: linear-gradient(90deg, transparent 10%, #000 100%);
+        pointer-events: none;
+        position: absolute;
       }
       .hero-content { position: relative; z-index: 1; }
       .eyebrow {
@@ -77,64 +93,86 @@
         text-transform: uppercase;
       }
       .availability {
-        background: var(--green-light);
+        background: rgb(255 255 255 / 7%);
         border-radius: 100px;
-        color: var(--green-dark);
+        color: #d7e6dc;
         display: inline-flex;
         font-size: .76rem;
         font-weight: 700;
         gap: 8px;
         padding: 7px 12px;
+        border: 1px solid rgb(255 255 255 / 10%);
       }
       .availability::before {
         align-self: center;
-        background: #43a878;
+        background: #79d99c;
         border-radius: 50%;
         content: "";
         height: 7px;
         width: 7px;
+        box-shadow: 0 0 10px rgb(121 217 156 / 75%);
       }
       .hero h1 {
-        font-size: clamp(2.8rem, 7vw, 5.35rem);
+        font-size: clamp(3rem, 6.5vw, 5.7rem);
         font-weight: 800;
         letter-spacing: -.075em;
-        line-height: 1.04;
+        line-height: 1.02;
         margin: 24px 0 18px;
-        max-width: 760px;
+        max-width: 790px;
       }
-      .hero h1 span { color: var(--green); }
-      .hero-copy { color: var(--muted); font-size: 1.08rem; max-width: 610px; }
+      .hero h1 span { color: #8cdda8; }
+      .hero .eyebrow { color: #9bd9ad; }
+      .hero-copy { color: #bdc9c1; font-size: 1.08rem; max-width: 570px; }
       .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-      .hero-contact { color: #647169; font-size: .88rem; margin-top: 28px; }
+      .hero .btn-success { --bs-btn-bg: #73cf91; --bs-btn-border-color: #73cf91; --bs-btn-color: #102017; --bs-btn-hover-bg: #92e0aa; --bs-btn-hover-border-color: #92e0aa; }
+      .hero .btn-outline-dark { --bs-btn-color: #edf4ef; --bs-btn-border-color: #5a685f; --bs-btn-hover-bg: #f1f5f2; --bs-btn-hover-border-color: #f1f5f2; --bs-btn-hover-color: #17231f; }
+      .hero-contact { color: #aab8ae; font-size: .84rem; margin-top: 29px; }
       .hero-contact a { text-decoration: none; }
-      .hero-contact a:hover { color: var(--green); }
-      .hero-contact .separator { color: #c1c9c3; margin: 0 9px; }
-      .hero-card {
-        background: var(--ink);
-        border-radius: 14px;
-        color: white;
-        margin: 30px 0 0 auto;
-        max-width: 330px;
+      .hero-contact a:hover { color: #93dfaa; }
+      .hero-contact .separator { color: #65756a; margin: 0 9px; }
+      .dev-visual {
+        background: linear-gradient(145deg, #1d2b23, #15211b);
+        border: 1px solid rgb(255 255 255 / 13%);
+        border-radius: 12px;
+        box-shadow: 0 30px 80px rgb(0 0 0 / 30%);
+        margin: 10px 0 0 auto;
+        max-width: 430px;
         overflow: hidden;
-        padding: 27px;
         position: relative;
       }
-      .hero-card::after {
-        border: 1px solid rgb(255 255 255 / 9%);
-        border-radius: 50%;
-        content: "";
-        height: 210px;
-        position: absolute;
-        right: -85px;
-        top: -105px;
-        width: 210px;
+      .dev-topbar {
+        align-items: center;
+        border-bottom: 1px solid rgb(255 255 255 / 9%);
+        color: #adbbb1;
+        display: flex;
+        font-size: .7rem;
+        justify-content: space-between;
+        padding: 13px 16px;
       }
-      .hero-card-label { color: #aab9af; font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; }
-      .hero-card h2 { font-size: 1.2rem; font-weight: 700; margin: 16px 0 7px; }
-      .hero-card p { color: #c1ccc4; font-size: .88rem; margin-bottom: 0; }
-      .hero-card-stat { border-top: 1px solid rgb(255 255 255 / 14%); margin-top: 23px; padding-top: 18px; }
-      .hero-card-stat strong { color: #89d3a7; font: 800 2rem var(--serif); }
-      .hero-card-stat span { color: #c1ccc4; font-size: .82rem; margin-left: 9px; }
+      .dev-dots { display: flex; gap: 5px; }
+      .dev-dots i { background: #d27d73; border-radius: 50%; height: 7px; width: 7px; }
+      .dev-dots i:nth-child(2) { background: #d8b66d; }
+      .dev-dots i:nth-child(3) { background: #79c792; }
+      .dev-file { border-bottom: 1px solid rgb(255 255 255 / 7%); color: #e0e9e2; font-size: .72rem; padding: 9px 17px; }
+      .dev-file i { color: #8bd8a2; margin-right: 7px; }
+      .dev-code { color: #d7e0d9; font: 500 .78rem/1.95 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 17px 18px 20px; }
+      .code-line { display: block; white-space: nowrap; }
+      .code-line .ln { color: #627568; display: inline-block; padding-right: 15px; text-align: right; width: 28px; }
+      .code-key { color: #c792ea; }
+      .code-fn { color: #82cfff; }
+      .code-string { color: #b7db8c; }
+      .code-comment { color: #7d9183; }
+      .dev-status {
+        align-items: center;
+        background: rgb(255 255 255 / 4%);
+        border-top: 1px solid rgb(255 255 255 / 8%);
+        color: #b5c3b9;
+        display: flex;
+        font-size: .68rem;
+        justify-content: space-between;
+        padding: 11px 16px;
+      }
+      .dev-status strong { color: #8ed9a6; font-weight: 600; }
       .section { padding: 86px 0; }
       .section-white { background: white; }
       .section-heading { margin-bottom: 34px; }
@@ -221,8 +259,8 @@
       .reveal { opacity: 0; transform: translateY(14px); transition: opacity .55s ease, transform .55s ease; }
       .reveal.is-visible { opacity: 1; transform: translateY(0); }
       @media (max-width: 767.98px) {
-        .hero { padding: 91px 0 58px; }
-        .hero-card { margin: 32px 0 0; max-width: none; }
+        .hero { min-height: 0; padding: 113px 0 62px; }
+        .dev-visual { margin: 26px 0 0; max-width: none; }
         .section { padding: 65px 0; }
         .navbar-collapse { padding: 9px 0 13px; }
       }
@@ -257,8 +295,8 @@
       <section class="hero" id="home">
         <div class="container hero-content">
           <div class="row align-items-center gy-4">
-            <div class="col-lg-8">
-              <span class="availability">Open to meaningful opportunities</span>
+            <div class="col-lg-7">
+              <span class="availability">5+ years building web applications</span>
               <p class="eyebrow mt-4 mb-0">PHP · Laravel · Backend Engineering</p>
               <h1>Building dependable<br>web products <span>that scale.</span></h1>
               <p class="hero-copy">I’m Ritesh, a PHP and Laravel developer with 5+ years of experience turning complex business needs into secure, scalable applications and APIs.</p>
@@ -272,12 +310,21 @@
                 <a href="tel:+917011010388"><i class="bi bi-telephone me-1" aria-hidden="true"></i> +91 70110 10388</a>
               </div>
             </div>
-            <div class="col-lg-4">
-              <aside class="hero-card">
-                <span class="hero-card-label">A little about my work</span>
-                <h2>Thoughtful engineering.<br>Practical outcomes.</h2>
-                <p>From hospital ERP and inventory systems to vendor portals and people platforms.</p>
-                <div class="hero-card-stat"><strong>5+</strong><span>years building for the web</span></div>
+            <div class="col-lg-5">
+              <aside class="dev-visual" aria-label="Decorative code editor illustration">
+                <div class="dev-topbar"><span class="dev-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>riteshranjan.dev</span><span><i class="bi bi-three-dots" aria-hidden="true"></i></span></div>
+                <div class="dev-file"><i class="bi bi-filetype-php" aria-hidden="true"></i> routes/api.php</div>
+                <div class="dev-code" aria-hidden="true">
+                  <span class="code-line"><span class="ln">01</span><span class="code-key">Route</span>::<span class="code-fn">middleware</span>(<span class="code-string">'auth:api'</span>)</span>
+                  <span class="code-line"><span class="ln">02</span>  -&gt;<span class="code-fn">prefix</span>(<span class="code-string">'inventory'</span>)</span>
+                  <span class="code-line"><span class="ln">03</span>  -&gt;<span class="code-fn">group</span>(<span class="code-key">function</span> () {</span>
+                  <span class="code-line"><span class="ln">04</span>    <span class="code-key">Route</span>::<span class="code-fn">apiResource</span>(</span>
+                  <span class="code-line"><span class="ln">05</span>      <span class="code-string">'stock'</span>, StockController::<span class="code-key">class</span></span>
+                  <span class="code-line"><span class="ln">06</span>    );</span>
+                  <span class="code-line"><span class="ln">07</span>});</span>
+                  <span class="code-line"><span class="ln">08</span><span class="code-comment">// built for reliable operations</span></span>
+                </div>
+                <div class="dev-status"><span><i class="bi bi-circle-fill me-1" style="font-size:.42rem;color:#79c792" aria-hidden="true"></i> Laravel · REST API</span><strong><i class="bi bi-check2 me-1" aria-hidden="true"></i>Ready to scale</strong></div>
               </aside>
             </div>
           </div>
