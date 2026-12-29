@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f4">
+    <meta name="description" content="Ritesh Ranjan is a PHP and Laravel developer with 5+ years of experience building scalable web applications, APIs, and enterprise platforms.">
+    <title>Ritesh Ranjan — PHP &amp; Laravel Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+      :root {
+        --ink: #17231f;
+        --muted: #68746e;
+        --paper: #f6f7f4;
+        --white: #fff;
+        --green: #237b57;
+        --green-dark: #15583d;
+        --green-light: #e3f1e8;
+        --line: #e4e9e4;
+        --serif: "Manrope", sans-serif;
+        --body: "DM Sans", sans-serif;
+      }
+
+      * { scroll-margin-top: 88px; }
+      body {
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--body);
+        font-size: 15px;
+        line-height: 1.7;
+      }
+      h1, h2, h3, h4, .navbar-brand { font-family: var(--serif); }
+      a { color: inherit; }
+      .navbar {
+        background: rgb(246 247 244 / 92%);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgb(228 233 228 / 80%);
+      }
+      .navbar-brand { color: var(--ink); font-size: 1rem; font-weight: 800; letter-spacing: -.04em; }
+      .brand-mark {
+        align-items: center;
+        background: var(--green);
+        border-radius: 10px;
+        color: white;
+        display: inline-flex;
+        height: 34px;
+        justify-content: center;
+        margin-right: 9px;
+        width: 34px;
+      }
+      .nav-link { color: #53615a; font-size: .88rem; font-weight: 600; }
+      .nav-link:hover, .nav-link.active { color: var(--green); }
+      .btn { border-radius: 7px; font-size: .9rem; font-weight: 700; padding: 11px 18px; }
+      .btn-success { --bs-btn-bg: var(--green); --bs-btn-border-color: var(--green); --bs-btn-hover-bg: var(--green-dark); --bs-btn-hover-border-color: var(--green-dark); }
+      .btn-outline-dark { --bs-btn-color: var(--ink); --bs-btn-border-color: #bfc9c2; --bs-btn-hover-bg: var(--ink); --bs-btn-hover-border-color: var(--ink); }
+      .hero { overflow: hidden; padding: 116px 0 86px; position: relative; }
+      .hero::after {
+        background: radial-gradient(ellipse at center, rgb(35 123 87 / 10%), transparent 68%);
+        content: "";
+        height: 540px;
+        pointer-events: none;
+        position: absolute;
+        right: -210px;
+        top: 12px;
+        width: 620px;
+      }
+      .hero-content { position: relative; z-index: 1; }
+      .eyebrow {
+        color: var(--green);
+        font-size: .75rem;
+        font-weight: 800;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+      }
+      .availability {
+        background: var(--green-light);
+        border-radius: 100px;
+        color: var(--green-dark);
+        display: inline-flex;
+        font-size: .76rem;
+        font-weight: 700;
+        gap: 8px;
+        padding: 7px 12px;
+      }
+      .availability::before {
+        align-self: center;
+        background: #43a878;
+        border-radius: 50%;
+        content: "";
+        height: 7px;
+        width: 7px;
+      }
+      .hero h1 {
+        font-size: clamp(2.8rem, 7vw, 5.35rem);
+        font-weight: 800;
+        letter-spacing: -.075em;
+        line-height: 1.04;
+        margin: 24px 0 18px;
+        max-width: 760px;
+      }
+      .hero h1 span { color: var(--green); }
+      .hero-copy { color: var(--muted); font-size: 1.08rem; max-width: 610px; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+      .hero-contact { color: #647169; font-size: .88rem; margin-top: 28px; }
+      .hero-contact a { text-decoration: none; }
+      .hero-contact a:hover { color: var(--green); }
+      .hero-contact .separator { color: #c1c9c3; margin: 0 9px; }
+      .hero-card {
+        background: var(--ink);
+        border-radius: 14px;
+        color: white;
+        margin: 30px 0 0 auto;
+        max-width: 330px;
+        overflow: hidden;
+        padding: 27px;
+        position: relative;
+      }
+      .hero-card::after {
+        border: 1px solid rgb(255 255 255 / 9%);
+        border-radius: 50%;
+        content: "";
+        height: 210px;
+        position: absolute;
+        right: -85px;
+        top: -105px;
+        width: 210px;
+      }
+      .hero-card-label { color: #aab9af; font-size: .76rem; letter-spacing: .08em; text-transform: uppercase; }
+      .hero-card h2 { font-size: 1.2rem; font-weight: 700; margin: 16px 0 7px; }
+      .hero-card p { color: #c1ccc4; font-size: .88rem; margin-bottom: 0; }
+      .hero-card-stat { border-top: 1px solid rgb(255 255 255 / 14%); margin-top: 23px; padding-top: 18px; }
+      .hero-card-stat strong { color: #89d3a7; font: 800 2rem var(--serif); }
+      .hero-card-stat span { color: #c1ccc4; font-size: .82rem; margin-left: 9px; }
+      .section { padding: 86px 0; }
+      .section-white { background: white; }
+      .section-heading { margin-bottom: 34px; }
+      .section-heading h2 { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; letter-spacing: -.06em; margin: 8px 0 10px; }
+      .section-heading p { color: var(--muted); margin: 0; max-width: 620px; }
+      .section-number { color: var(--green); font: 800 .78rem var(--serif); letter-spacing: .12em; }
+      .about-copy { color: var(--muted); font-size: 1rem; max-width: 760px; }
+      .strength-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+      .strength {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        color: #46534b;
+        font-size: .82rem;
+        font-weight: 600;
+        padding: 7px 11px;
+      }
+      .skill-group {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        height: 100%;
+        padding: 23px;
+      }
+      .skill-icon {
+        align-items: center;
+        background: var(--green-light);
+        border-radius: 8px;
+        color: var(--green-dark);
+        display: inline-flex;
+        font-size: 1.1rem;
+        height: 40px;
+        justify-content: center;
+        margin-bottom: 16px;
+        width: 40px;
+      }
+      .skill-group h3 { font-size: 1.02rem; font-weight: 800; margin-bottom: 10px; }
+      .skill-group p { color: var(--muted); font-size: .87rem; margin: 0; }
+      .project-card {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        padding: 24px;
+        transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+      }
+      .project-card:hover { border-color: #b7d4c2; box-shadow: 0 14px 35px rgb(25 57 39 / 7%); transform: translateY(-3px); }
+      .project-type { color: var(--green); font-size: .7rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+      .project-card h3 { font-size: 1.23rem; font-weight: 800; letter-spacing: -.035em; margin: 11px 0 9px; }
+      .project-card p { color: var(--muted); font-size: .88rem; }
+      .project-impact { color: var(--green-dark); font-size: .81rem; font-weight: 700; margin: 3px 0 15px; }
+      .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 12px; }
+      .project-tags span { background: #f1f5f1; border-radius: 4px; color: #53615a; font-size: .69rem; font-weight: 600; padding: 4px 8px; }
+      .experience-list { border-left: 1px solid #d5ded7; margin-left: 8px; padding-left: 27px; }
+      .experience-item { padding: 0 0 34px; position: relative; }
+      .experience-item:last-child { padding-bottom: 0; }
+      .experience-item::before { background: var(--green); border: 3px solid white; border-radius: 50%; box-shadow: 0 0 0 1px #b8d2c1; content: ""; height: 13px; left: -34px; position: absolute; top: 5px; width: 13px; }
+      .experience-meta { color: var(--green); font-size: .76rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+      .experience-item h3 { font-size: 1.12rem; font-weight: 800; margin: 5px 0; }
+      .experience-company { color: #4f5b54; font-size: .88rem; font-weight: 600; }
+      .experience-item p { color: var(--muted); font-size: .86rem; margin: 10px 0 0; max-width: 690px; }
+      .education-card { border: 1px solid var(--line); border-radius: 8px; padding: 19px; }
+      .education-card + .education-card { margin-top: 12px; }
+      .education-card h3 { font-size: .95rem; font-weight: 800; margin: 0 0 5px; }
+      .education-card p { color: var(--muted); font-size: .83rem; margin: 0; }
+      .contact-panel {
+        background: var(--ink);
+        border-radius: 14px;
+        color: white;
+        overflow: hidden;
+        padding: clamp(28px, 6vw, 58px);
+        position: relative;
+      }
+      .contact-panel::after { border: 1px solid rgb(255 255 255 / 9%); border-radius: 50%; content: ""; height: 370px; position: absolute; right: -110px; top: -220px; width: 370px; }
+      .contact-panel h2 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: -.065em; margin: 10px 0; max-width: 640px; }
+      .contact-panel p { color: #c0cbc3; max-width: 570px; }
+      .contact-panel .eyebrow { color: #92d3a9; }
+      .contact-panel .btn { position: relative; z-index: 1; }
+      footer { color: var(--muted); font-size: .8rem; padding: 23px 0; }
+      footer a { text-decoration: none; }
+      footer a:hover { color: var(--green); }
+      .reveal { opacity: 0; transform: translateY(14px); transition: opacity .55s ease, transform .55s ease; }
+      .reveal.is-visible { opacity: 1; transform: translateY(0); }
+      @media (max-width: 767.98px) {
+        .hero { padding: 91px 0 58px; }
+        .hero-card { margin: 32px 0 0; max-width: none; }
+        .section { padding: 65px 0; }
+        .navbar-collapse { padding: 9px 0 13px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+        .reveal { opacity: 1; transform: none; }
+      }
+    </style>
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#site-nav" data-bs-offset="100" tabindex="0">
+    <nav class="navbar navbar-expand-lg fixed-top" id="site-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#home">
+          <span class="brand-mark">R</span> Ritesh Ranjan
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navigation">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-success btn-sm" href="#contact">Let’s talk <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-8">
+              <span class="availability">Open to meaningful opportunities</span>
+              <p class="eyebrow mt-4 mb-0">PHP · Laravel · Backend Engineering</p>
+              <h1>Building dependable<br>web products <span>that scale.</span></h1>
+              <p class="hero-copy">I’m Ritesh, a PHP and Laravel developer with 5+ years of experience turning complex business needs into secure, scalable applications and APIs.</p>
+              <div class="hero-actions">
+                <a class="btn btn-success" href="#projects">Explore my work <i class="bi bi-arrow-down-right ms-1" aria-hidden="true"></i></a>
+                <a class="btn btn-outline-dark" href="Ritesh_Ranjan_5Yrs_Exp_Laravel.pdf" target="_blank" rel="noopener">View résumé <i class="bi bi-file-earmark-arrow-down ms-1" aria-hidden="true"></i></a>
+              </div>
+              <div class="hero-contact">
+                <a href="mailto:riteshranjan2594@gmail.com"><i class="bi bi-envelope me-1" aria-hidden="true"></i> riteshranjan2594@gmail.com</a>
+                <span class="separator">/</span>
+                <a href="tel:+917011010388"><i class="bi bi-telephone me-1" aria-hidden="true"></i> +91 70110 10388</a>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <aside class="hero-card">
+                <span class="hero-card-label">A little about my work</span>
+                <h2>Thoughtful engineering.<br>Practical outcomes.</h2>
+                <p>From hospital ERP and inventory systems to vendor portals and people platforms.</p>
+                <div class="hero-card-stat"><strong>5+</strong><span>years building for the web</span></div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white" id="about">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-3 mb-3"><span class="section-number">01 / ABOUT</span></div>
+            <div class="col-lg-9">
+              <div class="section-heading mb-3"><h2>Good software starts with understanding the problem.</h2></div>
+              <p class="about-copy">I’m a full-stack PHP developer focused on backend systems, application architecture, and integrations. I enjoy owning features from requirement analysis and database design through development, deployment, and support. I’ve worked across healthcare, enterprise operations, HR, and e-commerce—partnering with teams to deliver maintainable software that works in the real world.</p>
+              <div class="strength-list" aria-label="Core strengths">
+                <span class="strength">Backend architecture</span><span class="strength">REST API development</span>
+                <span class="strength">Database design &amp; tuning</span><span class="strength">Secure authentication</span>
+                <span class="strength">Queues &amp; scheduled jobs</span><span class="strength">Mentoring &amp; code reviews</span>
+                <span class="strength">Agile / Scrum</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">02 / TOOLKIT</span>
+            <h2>Tools I work with</h2>
+            <p>A practical stack for building, integrating, and supporting reliable web applications.</p>
+          </div>
+          <div class="row g-3">
+            <div class="col-sm-6 col-lg-3"><article class="skill-group"><span class="skill-icon"><i class="bi bi-code-slash" aria-hidden="true"></i></span><h3>Languages</h3><p>PHP, JavaScript, HTML5, CSS3</p></article></div>
+            <div class="col-sm-6 col-lg-3"><article class="skill-group"><span class="skill-icon"><i class="bi bi-layers" aria-hidden="true"></i></span><h3>Frameworks</h3><p>Laravel, Livewire, Yii2, CodeIgniter</p></article></div>
+            <div class="col-sm-6 col-lg-3"><article class="skill-group"><span class="skill-icon"><i class="bi bi-database" aria-hidden="true"></i></span><h3>Data &amp; APIs</h3><p>MySQL, database design, REST APIs, third-party integrations</p></article></div>
+            <div class="col-sm-6 col-lg-3"><article class="skill-group"><span class="skill-icon"><i class="bi bi-window" aria-hidden="true"></i></span><h3>Frontend</h3><p>Bootstrap, jQuery, AJAX, responsive interfaces</p></article></div>
+            <div class="col-sm-6 col-lg-3"><article class="skill-group"><span class="skill-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span><h3>Quality &amp; security</h3><p>Authentication, authorization, Laravel Debugbar, browser dev tools</p></article></div>
+            <div class="col-sm-6 col-lg-3"><article class="skill-group"><span class="skill-icon"><i class="bi bi-git" aria-hidden="true"></i></span><h3>Workflow</h3><p>Git, VS Code, Postman, Agile / Scrum</p></article></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">03 / SELECTED WORK</span>
+            <h2>Projects with purpose</h2>
+            <p>Enterprise platforms and business tools built around real operational needs.</p>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6 col-lg-4"><article class="project-card"><span class="project-type">Healthcare · Inventory</span><h3>HIIMS Panchakarma Inventory</h3><p>Led development of a centralized, multi-branch hospital inventory system covering purchasing, stock transfers, goods receipts, and vendor management.</p><div class="project-impact">Role-based access · Approval workflows · Performance tuning</div><div class="project-tags"><span>Laravel</span><span>MySQL</span><span>REST APIs</span><span>JavaScript</span></div></article></div>
+            <div class="col-md-6 col-lg-4"><article class="project-card"><span class="project-type">Healthcare · ERP</span><h3>HIIMS ERP</h3><p>Enhanced a live hospital ERP across patient management, OPD/IPD, billing, pharmacy, laboratory, appointments, and reporting.</p><div class="project-impact">Enterprise modules · Secure access · Query optimization</div><div class="project-tags"><span>CodeIgniter</span><span>MySQL</span><span>Bootstrap</span><span>REST APIs</span></div></article></div>
+            <div class="col-md-6 col-lg-4"><article class="project-card"><span class="project-type">Energy · Vendor platform</span><h3>ONGC Vendor Enlistment</h3><p>Built and supported a vendor registration and qualification portal aligned with procurement, quality, and safety requirements.</p><div class="project-impact">Streamlined registration · Ongoing platform support</div><div class="project-tags"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span><span>jQuery</span></div></article></div>
+            <div class="col-md-6 col-lg-4"><article class="project-card"><span class="project-type">Energy · Event logistics</span><h3>ONGC Events</h3><p>Developed a corporate event and guest logistics platform coordinating travel and hotel bookings, with APIs for mobile updates.</p><div class="project-impact">Bulk import cut manual coordination by 60%; errors reduced by 40%.</div><div class="project-tags"><span>Laravel</span><span>REST APIs</span><span>MySQL</span><span>AJAX</span></div></article></div>
+            <div class="col-md-6 col-lg-4"><article class="project-card"><span class="project-type">People · HR technology</span><h3>HRMS Platform</h3><p>Built a multi-tenant HRMS for attendance, payroll, employee records, benefits, and compliance, with recruitment, assets, and onboarding modules.</p><div class="project-impact">Multi-tenant · Modular workflows · Delivered on schedule</div><div class="project-tags"><span>Yii2</span><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div></article></div>
+            <div class="col-md-6 col-lg-4"><article class="project-card"><span class="project-type">More projects</span><h3>Commerce, HR &amp; real estate</h3><p>Also contributed to SignalHRM, a multi-vendor dairy delivery platform, and a real-estate plot booking system with interactive availability and role-based dashboards.</p><div class="project-impact">Authentication · Booking workflows · Responsive UX</div><div class="project-tags"><span>Laravel</span><span>Yii2</span><span>MySQL</span><span>jQuery</span></div></article></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">04 / EXPERIENCE</span>
+            <h2>Where I’ve made an impact</h2>
+            <p>Growing through hands-on delivery, collaboration, and ownership.</p>
+          </div>
+          <div class="row gy-5">
+            <div class="col-lg-8">
+              <div class="experience-list">
+                <article class="experience-item">
+                  <div class="experience-meta">May 2026 — Present</div>
+                  <h3>Full Stack PHP Developer</h3><div class="experience-company">Jeena Sikho Lifecare Ltd · Zirakpur, Punjab</div>
+                  <p>Build and support secure Laravel applications, APIs, reusable modules, and database schemas. Improve performance, manage queues and scheduled jobs, support production deployments, and mentor junior developers.</p>
+                </article>
+                <article class="experience-item">
+                  <div class="experience-meta">Aug 2024 — May 2026</div>
+                  <h3>PHP Developer</h3><div class="experience-company">Codeinit · Panchkula, Haryana</div>
+                  <p>Developed scalable Laravel backend systems and third-party integrations. Improved database queries, applied secure access practices, and contributed to code reviews, Agile planning, and team knowledge sharing.</p>
+                </article>
+                <article class="experience-item">
+                  <div class="experience-meta">Oct 2021 — Jul 2024</div>
+                  <h3>PHP Developer</h3><div class="experience-company">Mitiz Technologies Pvt. Ltd · Patna, Bihar</div>
+                  <p>Built and maintained applications with PHP, Laravel, and Yii2; optimized MySQL databases, integrated payment and social login services, and collaborated with frontend teams to ship responsive products.</p>
+                </article>
+              </div>
+            </div>
+            <aside class="col-lg-4" aria-label="Education">
+              <span class="section-number d-block mb-3">EDUCATION</span>
+              <div class="education-card"><h3>Bachelor of Computer Application</h3><p>A.N College · Patna, Bihar<br>2012 — 2015</p></div>
+              <div class="education-card"><h3>Intermediate</h3><p>S.G College · Ara, Bihar<br>2010 — 2012</p></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white" id="contact">
+        <div class="container">
+          <div class="contact-panel">
+            <span class="eyebrow">05 / GET IN TOUCH</span>
+            <h2>Have a challenging problem to solve?</h2>
+            <p>I’m always glad to talk about thoughtful engineering, interesting products, and opportunities to build something useful.</p>
+            <a class="btn btn-success mt-2" href="mailto:riteshranjan2594@gmail.com">Start a conversation <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-light mt-2 ms-2" href="tel:+917011010388">Call me <i class="bi bi-telephone ms-1" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span>© <span id="current-year">2026</span> Ritesh Ranjan. Built with care.</span>
+        <a href="#home">Back to top <i class="bi bi-arrow-up ms-1" aria-hidden="true"></i></a>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      const navCollapse = document.getElementById("navigation");
+      document.querySelectorAll("#navigation .nav-link, #navigation .btn").forEach((link) => {
+        link.addEventListener("click", () => {
+          if (window.matchMedia("(max-width: 991.98px)").matches) {
+            bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+          }
+        });
+      });
+
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll(".section-heading, .skill-group, .project-card, .experience-item, .education-card, .contact-panel").forEach((element) => {
+          element.classList.add("reveal");
+          revealObserver.observe(element);
+        });
+      }
+    </script>
+  </body>
+</html>
